@@ -12,11 +12,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/⏳_2+_years_full--stack-161b22?style=flat-square&labelColor=161b22" alt="2+ years full-stack" />
   <img src="https://img.shields.io/badge/🧩_25+_microservices_in_prod-161b22?style=flat-square&labelColor=161b22" alt="25+ microservices in prod" />
-  <img src="https://img.shields.io/badge/🌿_10+_open--source_contributions-161b22?style=flat-square&labelColor=161b22" alt="10+ open-source contributions" />
+  <img src="https://img.shields.io/badge/🌿_15+_merged_open--source_PRs-161b22?style=flat-square&labelColor=161b22" alt="15+ merged open-source PRs" />
   <br/><br/>
   <img src="https://img.shields.io/badge/🏆_5+_hackathon_wins-161b22?style=flat-square&labelColor=161b22" alt="5+ hackathon wins" />
   <img src="https://img.shields.io/badge/🎓_60+_students_mentored-161b22?style=flat-square&labelColor=161b22" alt="60+ students mentored" />
-  <img src="https://img.shields.io/badge/💼_5+_freelance_projects-161b22?style=flat-square&labelColor=161b22" alt="5+ freelance projects" />
+  <img src="https://img.shields.io/badge/💼_7+_freelance_projects-161b22?style=flat-square&labelColor=161b22" alt="7+ freelance projects" />
 </p>
 
 <p align="center">
@@ -36,8 +36,8 @@
 
 **Beyond code**
 - **Mentorship & Guidance :** 60+ students mentored in full-stack Java & web dev
-- **Freelance Delivery :** 5+ web & mobile products shipped end-to-end
-- **Open Source :** 10+ contributions to real-world projects
+- **Freelance Delivery :** 7+ web & mobile products shipped end-to-end
+- **Open Source :** 15+ merged PRs across Kubernetes, observability & developer tools
 
 <br/>
 
@@ -46,6 +46,7 @@
 | Project | About | Stack |
 | :--- | :--- | :--- |
 | **[radosgw-admin](https://github.com/nycanshu/radosgw-admin)** | Zero-dependency Node.js SDK for the Ceph RADOS Gateway Admin Ops API: manage users, buckets, quotas & rate limits programmatically. [docs](https://radosgw-admin.nycanshu.dev) | `TypeScript · Ceph` |
+| **[my-pet-buddy](https://github.com/nycanshu/my-pet-buddy)** | Animated pets that wander across your screen: started as a Chrome extension, now a desktop app for macOS & Windows too. [site](https://nycanshu.github.io/my-pet-buddy/) | `JavaScript · Chrome Extension` |
 
 <br/>
 
@@ -53,21 +54,26 @@
 
 | Project | About | Stack |
 | :--- | :--- | :--- |
+| **[Hookah Baar](https://hookah.nycanshu.dev)** | A virtual hookah you smoke with your hands, tracked on-device in the browser. 70K visits & 500K impressions on X. | `JavaScript · MediaPipe · Canvas` |
+| **[Smoke Bar](https://smoke.nycanshu.dev)** | Its sibling: a virtual cigarette you hold between your fingers. 30K+ visits & 200K+ impressions. | `React · MediaPipe · Canvas` |
 | **[stayoid](https://github.com/nycanshu/stayoid-app)** | Property-management SaaS for PG/hostel owners: a React Native app + Next.js web on a shared Django REST API. [live](https://stayoid-website.vercel.app) | `Next.js · Django · PostgreSQL · React Native` |
-| **[componentverse](https://github.com/nycanshu/componentverse)** | A hub for Power Platform devs to find, share & reuse pre-built Canvas app components. [live](https://componentverse.vercel.app) | `Next.js · Supabase` |
+| **[componentverse](https://componentverse.vercel.app)** | A hub for Power Platform devs to find, share & reuse pre-built Canvas app components. | `Next.js · Supabase` |
+
+<sub>Hookah Baar and Smoke Bar are 18+ simulations: no tobacco, no nicotine, nothing recorded.</sub>
 
 <br/>
 
 ## featured contributions
 
-<sub>Hacktoberfest '25 supercontributor · a few PRs I'm proud of.</sub>
+<sub>Hacktoberfest '25 supercontributor · a few merged PRs I'm proud of. <a href="https://nycanshu.dev/open-source/">see them all</a></sub>
 
 | Project | What I shipped | Stack |
 | :--- | :--- | :--- |
-| **[Kubeli](https://github.com/atilladeniz/Kubeli/pull/313)** | Port-forward history with one-click re-run for the Kubernetes desktop UI | `Rust · TypeScript` |
-| **[Claudian](https://github.com/YishenTu/claudian/pull/653)** | Reworked the composer's expand/collapse in this Obsidian + Claude plugin | `TypeScript` |
-| **[Superheroes-API](https://github.com/CyrilBaah/Superheroes-API/pull/53)** | Configurable rate-limiting middleware to keep the API stable under load | `Django` |
-| **[document-editor](https://github.com/amananandrai/document-editor-with-tiptap/pull/50)** | A4 multi-page layout, link modal & styling pass | `React · Tiptap` |
+| **[OpenChamber](https://github.com/openchamber/openchamber)** | Inline git blame in the source editor ([#9346](https://github.com/openchamber/openchamber/pull/9346)) and a fix for missing PRs in renamed repos ([#8638](https://github.com/openchamber/openchamber/pull/8638)) | `TypeScript · React` |
+| **[Kubeli](https://github.com/atilladeniz/Kubeli)** | Port-forward history with one-click re-run ([#313](https://github.com/atilladeniz/Kubeli/pull/313)), deployment restarts from the context menu ([#441](https://github.com/atilladeniz/Kubeli/pull/441)) and smarter pod shell detection ([#458](https://github.com/atilladeniz/Kubeli/pull/458)) | `Rust · TypeScript` |
+| **[OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)** | Container-based tests that skip cleanly when Docker isn't available ([#735](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/735)) | `Go · Docker` |
+| **[Superheroes-API](https://github.com/CyrilBaah/Superheroes-API)** | Configurable rate-limiting middleware to keep the API stable under load ([#53](https://github.com/CyrilBaah/Superheroes-API/pull/53)) | `Django` |
+| **[document-editor](https://github.com/amananandrai/document-editor-with-tiptap)** | A4 multi-page layout ([#77](https://github.com/amananandrai/document-editor-with-tiptap/pull/77)) and a link modal ([#60](https://github.com/amananandrai/document-editor-with-tiptap/pull/60)) | `React · Tiptap` |
 
 <br/>
 
@@ -76,6 +82,8 @@
 <p align="center">
 <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=d9a441&labelColor=161b22" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=d9a441&labelColor=161b22" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=d9a441&labelColor=161b22" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=d9a441&labelColor=161b22" alt="Rust" />
 <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=d9a441&labelColor=161b22" alt="Java" />
 <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=d9a441&labelColor=161b22" alt="Python" />
 <img src="https://img.shields.io/badge/Dart-161b22?style=flat-square&logo=dart&logoColor=d9a441&labelColor=161b22" alt="Dart" />
@@ -93,6 +101,7 @@
 <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=d9a441&labelColor=161b22" alt="Kubernetes" />
 <img src="https://img.shields.io/badge/Helm-161b22?style=flat-square&logo=helm&logoColor=d9a441&labelColor=161b22" alt="Helm" />
 <img src="https://img.shields.io/badge/Ceph-161b22?style=flat-square&logo=ceph&logoColor=d9a441&labelColor=161b22" alt="Ceph" />
+<img src="https://img.shields.io/badge/OpenTelemetry-161b22?style=flat-square&logo=opentelemetry&logoColor=d9a441&labelColor=161b22" alt="OpenTelemetry" />
 <img src="https://img.shields.io/badge/MinIO-161b22?style=flat-square&logo=minio&logoColor=d9a441&labelColor=161b22" alt="MinIO" />
 <img src="https://img.shields.io/badge/Keycloak-161b22?style=flat-square&logo=keycloak&logoColor=d9a441&labelColor=161b22" alt="Keycloak" />
 <img src="https://img.shields.io/badge/RabbitMQ-161b22?style=flat-square&logo=rabbitmq&logoColor=d9a441&labelColor=161b22" alt="RabbitMQ" />
@@ -133,7 +142,7 @@ I'm open to freelance projects and full-time roles.</p>
 <p align="center">
 <a href="https://nycanshu.dev"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=astro&logoColor=d9a441&labelColor=161b22" alt="portfolio" /></a>
 <a href="https://linkedin.com/in/okay-anshu"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=d9a441&labelColor=161b22" alt="linkedin" /></a>
-<a href="https://twitter.com/okay_anshu"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=fafafa&labelColor=161b22" alt="x" /></a>
+<a href="https://x.com/okay_anshu"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=fafafa&labelColor=161b22" alt="x" /></a>
 <a href="https://instagram.com/okay.anshu"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=d9a441&labelColor=161b22" alt="instagram" /></a>
 <a href="mailto:hkg43700@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=d9a441&labelColor=161b22" alt="email" /></a>
 </p>
